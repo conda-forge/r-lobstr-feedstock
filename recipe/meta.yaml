@@ -3,7 +3,7 @@
 
 package:
   name: r-lobstr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 31c094077c4cc3b6e9da14f4e4486fd45f45f5fe91514ed40bd282ccefbf640f
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
